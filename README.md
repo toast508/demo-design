@@ -2,7 +2,6 @@
 
 学科课程智能问答系统：**MySQL/BM25 精确问答 + Milvus 向量检索 + BGE 重排 + LLM 生成**，提供 FastAPI REST / WebSocket 接口和单页网页前端。
 
-> 本项目基于教学项目改造而来。上传或商用前，请先确认原项目代码、课程资料、题库数据的授权范围。课程 PDF、CSV、模型权重均未包含在仓库中。
 
 ## 功能
 
@@ -51,7 +50,7 @@ IntegratedQASystem (new_main.py)
 ├─ scripts/                    # 下载模型、初始化库、灌库、训练脚本
 ├─ config.example.ini          # 配置模板
 ├─ requirements.txt
-└─ legacy/                     # 旧教学代码（本地保留，不提交）
+
 ```
 
 ## 环境要求
@@ -202,8 +201,6 @@ rag_qa/data/java_data/*           # 课程资料，source=java
 - **MinIO 端口被占用**
   修改 `docker/milvus_redis/docker-compose.yml` 中 MinIO 的宿主机端口；Milvus 使用容器内地址，不受影响。
 
-- **`python app.py` 端口被占用 / 初始化两次**
-  使用 `python -m uvicorn app:app --host 0.0.0.0 --port 8003`。
 
 - **RAG 回答“信息不足”**
   Milvus 集合为空，先执行 `python scripts/ingest.py`。
