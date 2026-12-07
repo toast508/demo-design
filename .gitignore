@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+
+# Secrets / local config
+config.ini
+.env
+!config.example.ini
+
+# Logs
+logs/
+*.log
+
+# Models (download with scripts/download_models.py)
+rag_qa/models/
+rag_qa/core/bert_query_classifier/model.safetensors
+
+# Course data / datasets (bring your own)
+rag_qa/data/
+mysql_qa/data/
+
+# Generated evaluation artifacts
+rag_qa/rag_assesment/img.png
+rag_qa/rag_assesment/ragas_evaluation_results.csv
+
+# Training artifacts
+rag_qa/core/bert_outputs/
+rag_qa/core/bert_results/
+rag_qa/core/bert_classification_output/
+rag_qa/core/output/
+rag_qa/core/train_tmp/
+
+# Docker runtime data
+docker/milvus_redis/etcd_data/
+docker/milvus_redis/milvus_data/
+docker/milvus_redis/minio_data/
+docker/milvus_redis/redis_data/
+docker/mysql/mysql_data/
+
+# Local-only docker override
+docker/milvus_redis/docker-compose.override.yml
+
+# Archived teaching/demo code kept locally
+legacy/
+
+# OS
+.DS_Store
+Thumbs.db
