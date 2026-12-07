@@ -47,9 +47,6 @@ docker/mysql/mysql_data/
 # Local-only docker override
 docker/milvus_redis/docker-compose.override.yml
 
-# Archived teaching/demo code kept locally
-legacy/
-
 # OS
 .DS_Store
 Thumbs.db
